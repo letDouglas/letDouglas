@@ -1,11 +1,10 @@
 # Hey, I'm Damir 👋
 
-### **Cloud & Platform Engineer — Independent Contractor**
+### **Platform & DevOps Engineer | Kubernetes**
 
-I partner with enterprise clients to design, automate, and scale cloud-native infrastructure —
-from Zero-Trust security and GitOps automation to FinOps cost optimization and resilience engineering.
+I build and automate Kubernetes and cloud-native infrastructure. I enjoy open source, experimenting with new tools, and self-hosted and homelab setups.
 
-Currently holding: **Gremlin Certified Chaos Engineering Practitioner** · **CKA in progress**
+Certified: **Gremlin Chaos Engineering Practitioner** · **CKA in progress**
 
 ---
 
@@ -27,12 +26,12 @@ Currently holding: **Gremlin Certified Chaos Engineering Practitioner** · **CKA
 ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**Zero-Trust & Security**
+**Security**
 
 ![Vault](https://img.shields.io/badge/Vault-%23000000.svg?style=for-the-badge&logo=vault&logoColor=white)
 ![Cilium](https://img.shields.io/badge/Cilium-%23F8C517.svg?style=for-the-badge&logo=cilium&logoColor=black)
 
-**Resilience & Observability**
+**Observability**
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
@@ -43,13 +42,6 @@ Currently holding: **Gremlin Certified Chaos Engineering Practitioner** · **CKA
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-
----
-
-### ⚡ Currently building
-
-- **Aether** — multi-cluster AI infrastructure platform: Cluster API + vcluster + Vault + MLflow + Ollama + MCP Server
-- **CKA** prep — deep-diving Kubernetes internals
 
 ---
 
